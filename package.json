@@ -1,0 +1,14 @@
+{
+  "name": "ticketly",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Helpdesk board with SLA tracking",
+  "scripts": {
+    "test": "node --test tests/core.test.js",
+    "e2e": "node tests/e2e.js"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.0.0"
+  },
+  "license": "MIT"
+}
